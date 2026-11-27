@@ -4,7 +4,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Studio de Cílios | Agendamento</title>
+<title>Studio de Cílios | Agende seu horário</title>
 
 <style>
 * {
@@ -14,52 +14,54 @@
 }
 
 body {
-  font-family: 'Arial', sans-serif;
+  font-family: Arial, sans-serif;
   background: #fff8fa;
-  color: #573d48;
+  color: #654653;
 }
 
 header {
-  background: #f4dce5;
+  background: #f3dce5;
   padding: 28px 15px;
   text-align: center;
 }
 
 header h1 {
   font-family: Georgia, serif;
-  font-size: 34px;
-  color: #9b5874;
+  font-size: 36px;
+  color: #a45d7a;
 }
 
 header p {
-  margin-top: 8px;
-  letter-spacing: 2px;
+  letter-spacing: 3px;
   font-size: 12px;
+  margin-top: 8px;
 }
 
 nav {
-  padding: 15px;
-  text-align: center;
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 25px;
+  padding: 18px;
   background: white;
 }
 
 nav a {
-  color: #9b5874;
   text-decoration: none;
-  margin: 0 12px;
+  color: #a45d7a;
   font-size: 14px;
 }
 
 .hero {
   text-align: center;
-  padding: 65px 20px;
-  background: linear-gradient(#f8e6ed, #fff8fa);
+  padding: 85px 20px;
+  background: linear-gradient(#f5e1e9, #fff8fa);
 }
 
 .hero h2 {
   font-family: Georgia, serif;
-  font-size: 36px;
-  color: #985b75;
+  font-size: 40px;
+  color: #a45d7a;
   margin-bottom: 15px;
 }
 
@@ -67,111 +69,152 @@ nav a {
   margin-bottom: 25px;
 }
 
-.btn {
+.botao {
   display: inline-block;
   background: #b87591;
   color: white;
-  padding: 13px 25px;
-  border-radius: 25px;
-  text-decoration: none;
+  padding: 14px 28px;
   border: none;
+  border-radius: 30px;
   cursor: pointer;
+  text-decoration: none;
+  font-size: 15px;
 }
 
 section {
-  padding: 45px 20px;
-  max-width: 1000px;
+  padding: 55px 20px;
+  max-width: 1100px;
   margin: auto;
 }
 
 .titulo {
-  text-align: center;
-  color: #985b75;
   font-family: Georgia, serif;
-  font-size: 29px;
-  margin-bottom: 30px;
+  font-size: 32px;
+  color: #a45d7a;
+  text-align: center;
+  margin-bottom: 35px;
 }
 
 .servicos {
   display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
-  gap: 20px;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  gap: 25px;
 }
 
 .card {
   background: white;
-  padding: 25px;
-  border-radius: 15px;
+  border-radius: 18px;
+  overflow: hidden;
+  box-shadow: 0 4px 15px #ead4dd;
   text-align: center;
-  box-shadow: 0 3px 15px #ead4dd;
+  padding-bottom: 25px;
+}
+
+.card img {
+  width: 100%;
+  height: 240px;
+  object-fit: cover;
 }
 
 .card h3 {
-  color: #a55f7c;
-  margin-bottom: 12px;
+  color: #a45d7a;
+  margin: 20px 0 10px;
+  font-family: Georgia, serif;
+  font-size: 23px;
 }
 
 .card p {
+  padding: 0 20px;
   font-size: 14px;
   line-height: 1.6;
+}
+
+.preco {
+  display: block;
+  color: #b87591;
+  margin: 15px;
+  font-weight: bold;
 }
 
 .formulario {
   background: white;
   padding: 30px;
   border-radius: 18px;
-  box-shadow: 0 3px 15px #ead4dd;
+  box-shadow: 0 4px 15px #ead4dd;
   max-width: 600px;
   margin: auto;
 }
 
 label {
   display: block;
-  margin: 15px 0 7px;
-  font-size: 14px;
+  margin: 15px 0 8px;
   font-weight: bold;
+  font-size: 14px;
 }
 
 input, select, textarea {
   width: 100%;
   padding: 13px;
-  border: 1px solid #e6c6d3;
-  border-radius: 9px;
+  border: 1px solid #e5c6d3;
+  border-radius: 10px;
   background: #fffafd;
-  color: #573d48;
+  color: #654653;
   font-size: 15px;
-}
-
-textarea {
-  resize: vertical;
 }
 
 .formulario button {
   width: 100%;
   margin-top: 22px;
-  font-size: 15px;
+}
+
+.avaliacoes {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+  gap: 20px;
 }
 
 .avaliacao {
-  background: #f9eaf0;
-  border-radius: 15px;
+  background: white;
   padding: 25px;
-  margin: 15px auto;
-  max-width: 600px;
+  border-radius: 16px;
+  box-shadow: 0 4px 15px #ead4dd;
+}
+
+.avaliacao img {
+  width: 65px;
+  height: 65px;
+  border-radius: 50%;
+  object-fit: cover;
+  margin-bottom: 12px;
 }
 
 .estrelas {
-  color: #d49a37;
-  font-size: 22px;
-  margin-bottom: 10px;
+  color: #e3ae4d;
+  font-size: 23px;
+  margin: 10px 0;
+}
+
+.avaliacao p {
+  font-size: 14px;
+  line-height: 1.6;
+  margin-bottom: 12px;
 }
 
 footer {
-  background: #f1dce5;
+  background: #f3dce5;
   text-align: center;
-  padding: 25px;
-  font-size: 13px;
-  line-height: 1.8;
+  padding: 35px 15px;
+  line-height: 2;
+}
+
+footer h2 {
+  color: #a45d7a;
+  font-family: Georgia, serif;
+}
+
+@media(max-width: 500px) {
+  .hero h2 { font-size: 31px; }
+  .titulo { font-size: 27px; }
 }
 </style>
 </head>
@@ -180,65 +223,76 @@ footer {
 
 <header>
   <h1>Studio de Cílios</h1>
-  <p>REALCE SUA BELEZA ✨</p>
+  <p>REALCE SUA BELEZA ♡</p>
 </header>
 
 <nav>
   <a href="#inicio">Início</a>
-  <a href="#servicos">Serviços</a>
-  <a href="#agendamento">Agendar</a>
+  <a href="#modelos">Modelos</a>
+  <a href="#agendar">Agendamento</a>
   <a href="#avaliacoes">Avaliações</a>
 </nav>
 
 <div class="hero" id="inicio">
-  <h2>Seu olhar merece esse cuidado!</h2>
-  <p>Realce sua beleza com cílios delicados e personalizados.</p>
-  <a href="#agendamento" class="btn">Agendar horário</a>
+  <h2>Um olhar que encanta!</h2>
+  <p>Realce sua beleza com cílios feitos especialmente para você.</p>
+  <a href="#agendar" class="botao">Agendar agora ♡</a>
 </div>
 
-<section id="servicos">
-  <h2 class="titulo">Nossos serviços</h2>
+<section id="modelos">
+  <h2 class="titulo">Conheça nossos modelos</h2>
 
   <div class="servicos">
+
     <div class="card">
+      <img src="https://images.unsplash.com/photo-1583001809873-a128495da465?w=700" alt="Lash lifting">
       <h3>Lash Lifting</h3>
-      <p>Curvatura e realce dos cílios naturais, proporcionando um olhar destacado.</p>
+      <p>Curvatura dos cílios naturais para um olhar delicado e destacado.</p>
+      <span class="preco">Consulte o valor</span>
+      <a href="#agendar" class="botao">Escolher modelo</a>
     </div>
 
     <div class="card">
+      <img src="https://images.unsplash.com/photo-1512496015851-a90fb38ba796?w=700" alt="Cílios natural">
       <h3>Cílios Natural</h3>
-      <p>Um efeito delicado e leve, perfeito para quem ama naturalidade.</p>
+      <p>Um efeito leve e discreto, ideal para quem ama naturalidade.</p>
+      <span class="preco">Consulte o valor</span>
+      <a href="#agendar" class="botao">Escolher modelo</a>
     </div>
 
     <div class="card">
+      <img src="https://images.unsplash.com/photo-1522335789203-aabd1fc54bc9?w=700" alt="Cílios cheio">
       <h3>Cílios Cheio</h3>
-      <p>Um olhar mais marcante e volumoso para quem ama destaque.</p>
+      <p>Volume marcante para destacar ainda mais o seu olhar.</p>
+      <span class="preco">Consulte o valor</span>
+      <a href="#agendar" class="botao">Escolher modelo</a>
     </div>
+
   </div>
 </section>
 
-<section id="agendamento">
+<section id="agendar">
   <h2 class="titulo">Agende seu horário ♡</h2>
 
   <form class="formulario" id="formAgendamento">
 
-    <label>Seu nome:</label>
-    <input type="text" id="nome" placeholder="Digite seu nome" required>
+    <label>Nome:</label>
+    <input type="text" id="nome" placeholder="Seu nome completo" required>
 
-    <label>Escolha o procedimento:</label>
+    <label>Modelo desejado:</label>
     <select id="servico" required>
-      <option value="">Selecione um serviço</option>
+      <option value="">Escolha seu modelo</option>
       <option>Lash Lifting</option>
       <option>Cílios Natural</option>
       <option>Cílios Cheio</option>
     </select>
 
-    <label>Escolha a data:</label>
+    <label>Data:</label>
     <input type="date" id="data" required>
 
-    <label>Escolha o horário:</label>
+    <label>Horário:</label>
     <select id="horario" required>
-      <option value="">Selecione um horário</option>
+      <option value="">Escolha um horário</option>
       <option>08:00</option>
       <option>09:00</option>
       <option>10:00</option>
@@ -250,49 +304,65 @@ footer {
       <option>17:00</option>
     </select>
 
-    <button class="btn" type="submit">Solicitar agendamento ♡</button>
-    <p id="mensagem" style="margin-top:15px;text-align:center"></p>
+    <button type="submit" class="botao">Solicitar agendamento</button>
+
+    <p id="mensagem" style="text-align:center;margin-top:18px"></p>
   </form>
 </section>
 
 <section id="avaliacoes">
-  <h2 class="titulo">Avaliações das clientes ♡</h2>
+  <h2 class="titulo">O que nossas clientes dizem ♡</h2>
 
-  <div id="listaAvaliacoes">
+  <div class="avaliacoes" id="listaAvaliacoes">
+
     <div class="avaliacao">
       <div class="estrelas">★★★★★</div>
-      <p>Seu comentário pode aparecer aqui!</p>
+      <p>"Amei o resultado! Ficou delicado e exatamente como eu queria."</p>
+      <strong>Cliente satisfeita ♡</strong>
     </div>
+
+    <div class="avaliacao">
+      <div class="estrelas">★★★★★</div>
+      <p>"Atendimento maravilhoso e muito capricho em cada detalhe!"</p>
+      <strong>Cliente satisfeita ♡</strong>
+    </div>
+
+    <div class="avaliacao">
+      <div class="estrelas">★★★★★</div>
+      <p>"Meus cílios ficaram lindos. Com certeza voltarei!"</p>
+      <strong>Cliente satisfeita ♡</strong>
+    </div>
+
   </div>
 
+  <br>
+
   <form class="formulario" id="formAvaliacao">
-    <h3 style="text-align:center;color:#985b75">
-      Deixe sua avaliação
-    </h3>
+    <h3 style="text-align:center;color:#a45d7a">Deixe sua avaliação</h3>
 
     <label>Seu nome:</label>
     <input type="text" id="nomeAvaliacao" required>
 
     <label>Sua nota:</label>
-    <select id="nota" required>
-      <option value="5">★★★★★ - Excelente</option>
-      <option value="4">★★★★ - Muito bom</option>
-      <option value="3">★★★ - Bom</option>
-      <option value="2">★★ - Regular</option>
-      <option value="1">★ - Precisa melhorar</option>
+    <select id="nota">
+      <option value="5">★★★★★</option>
+      <option value="4">★★★★</option>
+      <option value="3">★★★</option>
+      <option value="2">★★</option>
+      <option value="1">★</option>
     </select>
 
     <label>Seu comentário:</label>
-    <textarea id="comentario" rows="4" placeholder="Conte como foi sua experiência..." required></textarea>
+    <textarea id="comentario" rows="4" required></textarea>
 
-    <button class="btn" type="submit">Enviar avaliação</button>
+    <button type="submit" class="botao">Publicar avaliação ♡</button>
   </form>
 </section>
 
 <footer>
-  <h3>Studio de Cílios ♡</h3>
-  <p>Obrigada pela preferência!</p>
-  <p>Agende seu horário e venha realçar sua beleza.</p>
+  <h2>Studio de Cílios ♡</h2>
+  <p>Obrigada por escolher nosso trabalho!</p>
+  <p>Seu olhar, nossa paixão.</p>
   <p>© 2026 - Todos os direitos reservados.</p>
 </footer>
 
@@ -313,14 +383,28 @@ document.getElementById("formAgendamento").addEventListener("submit", function(e
   const data = document.getElementById("data").value;
   const horario = document.getElementById("horario").value;
 
-  document.getElementById("mensagem").innerHTML =
-    `Obrigada, ${nome}! ♡<br>
-    Seu pedido de agendamento para ${servico},
-    no dia ${data.split("-").reverse().join("/")},
-    às ${horario}, foi registrado nesta página.
-    Aguarde a confirmação do Studio!`;
+  const mensagem = `Olá! Gostaria de solicitar um agendamento.
 
-  this.reset();
+Nome: ${nome}
+Procedimento: ${servico}
+Data: ${data.split("-").reverse().join("/")}
+Horário: ${horario}`;
+
+  document.getElementById("mensagem").textContent =
+    "Pedido preparado! Escolha o WhatsApp para enviar.";
+
+  const whatsapp = "https://wa.me/SEUNUMERO?text=" +
+    encodeURIComponent(mensagem);
+
+  const link = document.createElement("a");
+  link.href = whatsapp;
+  link.target = "_blank";
+  link.rel = "noopener";
+  link.className = "botao";
+  link.style.marginTop = "12px";
+  link.textContent = "Enviar pelo WhatsApp";
+  document.getElementById("mensagem").appendChild(document.createElement("br"));
+  document.getElementById("mensagem").appendChild(link);
 });
 
 document.getElementById("formAvaliacao").addEventListener("submit", function(e) {
@@ -330,8 +414,8 @@ document.getElementById("formAvaliacao").addEventListener("submit", function(e) 
   const nota = Number(document.getElementById("nota").value);
   const comentario = document.getElementById("comentario").value;
 
-  const avaliacao = document.createElement("div");
-  avaliacao.className = "avaliacao";
+  const card = document.createElement("div");
+  card.className = "avaliacao";
 
   const estrelas = document.createElement("div");
   estrelas.className = "estrelas";
@@ -343,8 +427,8 @@ document.getElementById("formAvaliacao").addEventListener("submit", function(e) 
   const cliente = document.createElement("strong");
   cliente.textContent = nome;
 
-  avaliacao.append(estrelas, texto, cliente);
-  document.getElementById("listaAvaliacoes").appendChild(avaliacao);
+  card.append(estrelas, texto, cliente);
+  document.getElementById("listaAvaliacoes").appendChild(card);
 
   this.reset();
 });
