@@ -1,0 +1,354 @@
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Studio de Cílios | Agendamento</title>
+
+<style>
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Arial', sans-serif;
+  background: #fff8fa;
+  color: #573d48;
+}
+
+header {
+  background: #f4dce5;
+  padding: 28px 15px;
+  text-align: center;
+}
+
+header h1 {
+  font-family: Georgia, serif;
+  font-size: 34px;
+  color: #9b5874;
+}
+
+header p {
+  margin-top: 8px;
+  letter-spacing: 2px;
+  font-size: 12px;
+}
+
+nav {
+  padding: 15px;
+  text-align: center;
+  background: white;
+}
+
+nav a {
+  color: #9b5874;
+  text-decoration: none;
+  margin: 0 12px;
+  font-size: 14px;
+}
+
+.hero {
+  text-align: center;
+  padding: 65px 20px;
+  background: linear-gradient(#f8e6ed, #fff8fa);
+}
+
+.hero h2 {
+  font-family: Georgia, serif;
+  font-size: 36px;
+  color: #985b75;
+  margin-bottom: 15px;
+}
+
+.hero p {
+  margin-bottom: 25px;
+}
+
+.btn {
+  display: inline-block;
+  background: #b87591;
+  color: white;
+  padding: 13px 25px;
+  border-radius: 25px;
+  text-decoration: none;
+  border: none;
+  cursor: pointer;
+}
+
+section {
+  padding: 45px 20px;
+  max-width: 1000px;
+  margin: auto;
+}
+
+.titulo {
+  text-align: center;
+  color: #985b75;
+  font-family: Georgia, serif;
+  font-size: 29px;
+  margin-bottom: 30px;
+}
+
+.servicos {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 20px;
+}
+
+.card {
+  background: white;
+  padding: 25px;
+  border-radius: 15px;
+  text-align: center;
+  box-shadow: 0 3px 15px #ead4dd;
+}
+
+.card h3 {
+  color: #a55f7c;
+  margin-bottom: 12px;
+}
+
+.card p {
+  font-size: 14px;
+  line-height: 1.6;
+}
+
+.formulario {
+  background: white;
+  padding: 30px;
+  border-radius: 18px;
+  box-shadow: 0 3px 15px #ead4dd;
+  max-width: 600px;
+  margin: auto;
+}
+
+label {
+  display: block;
+  margin: 15px 0 7px;
+  font-size: 14px;
+  font-weight: bold;
+}
+
+input, select, textarea {
+  width: 100%;
+  padding: 13px;
+  border: 1px solid #e6c6d3;
+  border-radius: 9px;
+  background: #fffafd;
+  color: #573d48;
+  font-size: 15px;
+}
+
+textarea {
+  resize: vertical;
+}
+
+.formulario button {
+  width: 100%;
+  margin-top: 22px;
+  font-size: 15px;
+}
+
+.avaliacao {
+  background: #f9eaf0;
+  border-radius: 15px;
+  padding: 25px;
+  margin: 15px auto;
+  max-width: 600px;
+}
+
+.estrelas {
+  color: #d49a37;
+  font-size: 22px;
+  margin-bottom: 10px;
+}
+
+footer {
+  background: #f1dce5;
+  text-align: center;
+  padding: 25px;
+  font-size: 13px;
+  line-height: 1.8;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+  <h1>Studio de Cílios</h1>
+  <p>REALCE SUA BELEZA ✨</p>
+</header>
+
+<nav>
+  <a href="#inicio">Início</a>
+  <a href="#servicos">Serviços</a>
+  <a href="#agendamento">Agendar</a>
+  <a href="#avaliacoes">Avaliações</a>
+</nav>
+
+<div class="hero" id="inicio">
+  <h2>Seu olhar merece esse cuidado!</h2>
+  <p>Realce sua beleza com cílios delicados e personalizados.</p>
+  <a href="#agendamento" class="btn">Agendar horário</a>
+</div>
+
+<section id="servicos">
+  <h2 class="titulo">Nossos serviços</h2>
+
+  <div class="servicos">
+    <div class="card">
+      <h3>Lash Lifting</h3>
+      <p>Curvatura e realce dos cílios naturais, proporcionando um olhar destacado.</p>
+    </div>
+
+    <div class="card">
+      <h3>Cílios Natural</h3>
+      <p>Um efeito delicado e leve, perfeito para quem ama naturalidade.</p>
+    </div>
+
+    <div class="card">
+      <h3>Cílios Cheio</h3>
+      <p>Um olhar mais marcante e volumoso para quem ama destaque.</p>
+    </div>
+  </div>
+</section>
+
+<section id="agendamento">
+  <h2 class="titulo">Agende seu horário ♡</h2>
+
+  <form class="formulario" id="formAgendamento">
+
+    <label>Seu nome:</label>
+    <input type="text" id="nome" placeholder="Digite seu nome" required>
+
+    <label>Escolha o procedimento:</label>
+    <select id="servico" required>
+      <option value="">Selecione um serviço</option>
+      <option>Lash Lifting</option>
+      <option>Cílios Natural</option>
+      <option>Cílios Cheio</option>
+    </select>
+
+    <label>Escolha a data:</label>
+    <input type="date" id="data" required>
+
+    <label>Escolha o horário:</label>
+    <select id="horario" required>
+      <option value="">Selecione um horário</option>
+      <option>08:00</option>
+      <option>09:00</option>
+      <option>10:00</option>
+      <option>11:00</option>
+      <option>13:00</option>
+      <option>14:00</option>
+      <option>15:00</option>
+      <option>16:00</option>
+      <option>17:00</option>
+    </select>
+
+    <button class="btn" type="submit">Solicitar agendamento ♡</button>
+    <p id="mensagem" style="margin-top:15px;text-align:center"></p>
+  </form>
+</section>
+
+<section id="avaliacoes">
+  <h2 class="titulo">Avaliações das clientes ♡</h2>
+
+  <div id="listaAvaliacoes">
+    <div class="avaliacao">
+      <div class="estrelas">★★★★★</div>
+      <p>Seu comentário pode aparecer aqui!</p>
+    </div>
+  </div>
+
+  <form class="formulario" id="formAvaliacao">
+    <h3 style="text-align:center;color:#985b75">
+      Deixe sua avaliação
+    </h3>
+
+    <label>Seu nome:</label>
+    <input type="text" id="nomeAvaliacao" required>
+
+    <label>Sua nota:</label>
+    <select id="nota" required>
+      <option value="5">★★★★★ - Excelente</option>
+      <option value="4">★★★★ - Muito bom</option>
+      <option value="3">★★★ - Bom</option>
+      <option value="2">★★ - Regular</option>
+      <option value="1">★ - Precisa melhorar</option>
+    </select>
+
+    <label>Seu comentário:</label>
+    <textarea id="comentario" rows="4" placeholder="Conte como foi sua experiência..." required></textarea>
+
+    <button class="btn" type="submit">Enviar avaliação</button>
+  </form>
+</section>
+
+<footer>
+  <h3>Studio de Cílios ♡</h3>
+  <p>Obrigada pela preferência!</p>
+  <p>Agende seu horário e venha realçar sua beleza.</p>
+  <p>© 2026 - Todos os direitos reservados.</p>
+</footer>
+
+<script>
+const dataInput = document.getElementById("data");
+const hoje = new Date();
+const ano = hoje.getFullYear();
+const mes = String(hoje.getMonth()+1).padStart(2,"0");
+const dia = String(hoje.getDate()).padStart(2,"0");
+
+dataInput.min = `${ano}-${mes}-${dia}`;
+
+document.getElementById("formAgendamento").addEventListener("submit", function(e) {
+  e.preventDefault();
+
+  const nome = document.getElementById("nome").value;
+  const servico = document.getElementById("servico").value;
+  const data = document.getElementById("data").value;
+  const horario = document.getElementById("horario").value;
+
+  document.getElementById("mensagem").innerHTML =
+    `Obrigada, ${nome}! ♡<br>
+    Seu pedido de agendamento para ${servico},
+    no dia ${data.split("-").reverse().join("/")},
+    às ${horario}, foi registrado nesta página.
+    Aguarde a confirmação do Studio!`;
+
+  this.reset();
+});
+
+document.getElementById("formAvaliacao").addEventListener("submit", function(e) {
+  e.preventDefault();
+
+  const nome = document.getElementById("nomeAvaliacao").value;
+  const nota = Number(document.getElementById("nota").value);
+  const comentario = document.getElementById("comentario").value;
+
+  const avaliacao = document.createElement("div");
+  avaliacao.className = "avaliacao";
+
+  const estrelas = document.createElement("div");
+  estrelas.className = "estrelas";
+  estrelas.textContent = "★".repeat(nota) + "☆".repeat(5-nota);
+
+  const texto = document.createElement("p");
+  texto.textContent = comentario;
+
+  const cliente = document.createElement("strong");
+  cliente.textContent = nome;
+
+  avaliacao.append(estrelas, texto, cliente);
+  document.getElementById("listaAvaliacoes").appendChild(avaliacao);
+
+  this.reset();
+});
+</script>
+
+</body>
+</html>
